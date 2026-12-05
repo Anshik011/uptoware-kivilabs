@@ -1454,7 +1454,7 @@ return [
     'organization_information' => 'Organization Information:',
     'question_support_regarding_service' => 'For any questions or support regarding this invoice or our services, please contact us via phone or email',
     'more_information' => 'For more information, visit our website:',
-    'all_rights_reserved' => '© 2025 All Rights Reserved by IQONIC Design',
+    'all_rights_reserved' => '© 2026 All Rights Reserved by Uptoware',
     'vendor_not_found' => 'Vendor not found or user is not vendor',
     'you_cannot_add_collector' => 'You cannot add a collector. You have reached your limit.',
     'constant_not_found' => 'Constant not found',

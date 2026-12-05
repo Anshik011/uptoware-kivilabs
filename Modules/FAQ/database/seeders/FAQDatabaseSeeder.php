@@ -19,8 +19,8 @@ class FAQDatabaseSeeder extends Seeder
         Schema::disableForeignKeyConstraints();
         $faqs = [
             [
-                'question' => 'What is KiviLabs?',
-                'answer' => 'KiviLabs is a laboratory appointment management system that helps users book lab tests, manage appointments, and ensure efficient sample collection.',
+                'question' => 'What is Uptoware Labs?',
+                'answer' => 'Uptoware Labs is a laboratory appointment management system that helps users book lab tests, manage appointments, and ensure efficient sample collection.',
                 'status' => 1
             ],
             [
@@ -35,7 +35,7 @@ class FAQDatabaseSeeder extends Seeder
             ],
             [
                 'question' => 'What types of tests are available?',
-                'answer' => 'KiviLabs offers various tests, including blood tests, urine tests, diagnostic tests, and more. The availability depends on the selected lab.',
+                'answer' => 'Uptoware Labs offers various tests, including blood tests, urine tests, diagnostic tests, and more. The availability depends on the selected lab.',
                 'status' => 1
             ],
             [
@@ -45,7 +45,7 @@ class FAQDatabaseSeeder extends Seeder
             ],
             [
                 'question' => 'What payment methods are supported?',
-                'answer' => 'KiviLabs supports online payments Stripe, Paypal etc. and offline payments at the lab.',
+                'answer' => 'Uptoware Labs supports online payments Stripe, Paypal etc. and offline payments at the lab.',
                 'status' => 1
             ],
             [
@@ -79,8 +79,8 @@ class FAQDatabaseSeeder extends Seeder
                 'status' => 1
             ],
             [
-                'question' => 'How does KiviLabs notify users?',
-                'answer' => 'KiviLabs sends real-time notifications for appointment updates, payment confirmations.',
+                'question' => 'How does Uptoware Labs notify users?',
+                'answer' => 'Uptoware Labs sends real-time notifications for appointment updates, payment confirmations.',
                 'status' => 1
             ],
             [
@@ -109,8 +109,8 @@ class FAQDatabaseSeeder extends Seeder
                 'status' => 1
             ],
             [
-                'question' => 'Is my data secure with KiviLabs?',
-                'answer' => 'Yes, KiviLabs ensures all user data is encrypted and complies with industry-standard security protocols.',
+                'question' => 'Is my data secure with Uptoware Labs?',
+                'answer' => 'Yes, Uptoware Labs ensures all user data is encrypted and complies with industry-standard security protocols.',
                 'status' => 1
             ]
         ];

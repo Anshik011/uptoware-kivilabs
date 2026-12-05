@@ -17,7 +17,7 @@ trait NotificationTrait
         date_default_timezone_set($app_setting->time_zone ?? 'UTC');
         $admin = User::where('user_type', 'admin')->first();
         $adminId=$admin->id;
-        $data['platform_name']=setting('app_name') ?? 'kivilab';
+        $data['platform_name']=setting('app_name') ?? 'Uptoware Labs';
         if(!empty($data['user_id']) && $data['user_id']){
             $userId = [$data['user_id']];
             $data['user_name'] = $data['user']->full_name ?? '';

@@ -13,7 +13,7 @@
 @section('container')
 
 <h6 class="setup-title">{{__('messages.admin_login_credentials')}}</h6>
-<p class="text-center">{{__('messages.lbl_email')}}: <b>admin@kivilab.com</b></p>
+<p class="text-center">{{__('messages.lbl_email')}}: <b>admin@uptoware.com</b></p>
 <p class="text-center">{{__('messages.lbl_password')}}: <b>12345678</b></p>
 
  <div class="setup-actions">

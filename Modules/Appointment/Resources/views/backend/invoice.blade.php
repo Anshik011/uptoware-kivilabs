@@ -42,7 +42,7 @@
         <div style="padding-bottom: 16px; margin-bottom: 16px; border-bottom:  1px solid #ccc;">
             <div style="overflow: hidden;">
                 <div style="float:left; display: inline-block;">
-                    <img src="https://apps.iqonic.design/kivilabs/img/logo/logo.png" height="30" width="30">
+                    <img src="{{ asset('img/logo/logo.png') }}" height="30" alt="Uptoware Labs">
                 </div>
                 <div style="float:right; text-align:right;">
                     <span style="color: #828A90;">{{ __('messages.invoice_date') }}:</span><span style="color: #3F414D; padding-right: 60px;">
